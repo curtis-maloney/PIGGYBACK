@@ -1,0 +1,1 @@
+1.0.0 | PGB-01 Standard | https://raw.githubusercontent.com/curtis-maloney/PIGGYBACK/main/firmware/PGB01_Standard_1.0.0.bin |
