@@ -1,1 +1,1 @@
-1.1.1 | PGB-01 Standard | https://raw.githubusercontent.com/curtis-maloney/PIGGYBACK/main/firmware/PGB01_Standard_1.1.1.bin | 1e93a5224edf59c900f6d6cef39ccf24be27ddc81a74895305bc4b98e8c11d70 | Removed PGB-01 text from the splash screen
+1.1.2 | PGB-01 Standard | https://raw.githubusercontent.com/curtis-maloney/PIGGYBACK/main/firmware/PGB01_Standard_1.1.2.bin | d215c09cf51b67ca5d4c72bf22b8bd8654b7d160b7a953220ca28487a4240c00 | Removed PGB-01 text from the splash screen
