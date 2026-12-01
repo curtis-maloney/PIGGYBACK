@@ -1,1 +1,2 @@
 1.1.2 | PGB-01 Standard | https://raw.githubusercontent.com/curtis-maloney/PIGGYBACK/main/firmware/PGB01_Standard_1.1.2.bin | d215c09cf51b67ca5d4c72bf22b8bd8654b7d160b7a953220ca28487a4240c00 | Removed PGB-01 text from the splash screen
+1.1.3 | Standard | https://raw.githubusercontent.com/curtis-maloney/PIGGYBACK/main/firmware/Piggyback_Standard_1.1.3.bin | fdb5c137fed482cb98f532d7209ed1e07bfcfd4c5aac9d17e8207a4238a257d7 | Splash shows the current version; PGB-01 name removed
